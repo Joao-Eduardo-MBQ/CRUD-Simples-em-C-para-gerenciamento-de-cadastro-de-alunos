@@ -3,7 +3,6 @@
 #include <ctype.h> 
 #include <stdlib.h> 
 #include <stdbool.h>
-#include "FuncsVer.c" 
 #include "FuncsVer.h" 
 #include <windows.h> // Para criar o CRUD
 
